@@ -5,6 +5,12 @@ All notable changes to the WP Theme JSON Editor extension will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.1] - 2026-11-30
+
+### Changed
+
+- Core-scan definitions refreshed. The snapshot adds `settings.transform.scale`, `settings.transform.translate`, `styles.transform.scale`, and `styles.transform.translate`, which Gutenberg supports and WordPress core does not yet ([#52](https://github.com/s3rgiosan/vscode-wp-theme-json-editor/pull/52)).
+
 ## [1.8.0] - 2026-11-24
 
 ### Changed
@@ -210,7 +216,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Extension settings: `defaultLayout`, `showExperimentalByDefault`, `schemaVersion`.
 - CI/CD: GitHub Actions for CI, release, and weekly core-scan refresh.
 
-[Unreleased]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.8.0...HEAD
+[Unreleased]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.8.1...HEAD
+[1.8.1]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.8.0...1.8.1
 [1.8.0]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.7.4...1.8.0
 [1.7.4]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.7.3...1.7.4
 [1.7.3]: https://github.com/s3rgiosan/vscode-wp-theme-json-editor/compare/1.7.2...1.7.3
