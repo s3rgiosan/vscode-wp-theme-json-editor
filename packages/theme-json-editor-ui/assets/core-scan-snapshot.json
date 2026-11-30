@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T23:38:57.652Z",
+  "generatedAt": "2026-11-30T18:51:09.653Z",
   "wpVersion": "7.1",
   "experimental": [
     "__experimentalBorder",
@@ -74,6 +74,8 @@
     "settings.spacing.units",
     "settings.transform",
     "settings.transform.rotate",
+    "settings.transform.scale",
+    "settings.transform.translate",
     "settings.typography",
     "settings.typography.customFontSize",
     "settings.typography.defaultFontSizes",
@@ -140,6 +142,10 @@
     "styles.spacing.padding",
     "styles.transform",
     "styles.transform.rotate",
+    "styles.transform.scale",
+    "styles.transform.translate",
+    "styles.transform.translate.x",
+    "styles.transform.translate.y",
     "styles.typography",
     "styles.typography.fontFamily",
     "styles.typography.fontSize",
@@ -216,6 +222,8 @@
     "settings.spacing.spacingSizes": "array",
     "settings.spacing.units": "array",
     "settings.transform.rotate": "boolean",
+    "settings.transform.scale": "boolean",
+    "settings.transform.translate": "boolean",
     "settings.typography.customFontSize": "boolean",
     "settings.typography.defaultFontSizes": "boolean",
     "settings.typography.defaultTextShadowPresets": "boolean",
@@ -275,6 +283,12 @@
     "styles.spacing.margin": "object",
     "styles.spacing.padding": "object",
     "styles.transform.rotate": "string",
+    "styles.transform.scale": [
+      "number",
+      "string"
+    ],
+    "styles.transform.translate.x": "string",
+    "styles.transform.translate.y": "string",
     "styles.typography.fontFamily": "string",
     "styles.typography.fontSize": "string",
     "styles.typography.fontStyle": "string",
